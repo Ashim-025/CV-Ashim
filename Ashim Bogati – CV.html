@@ -1,0 +1,238 @@
+<html>
+<head>
+
+  <title>Ashim Bogati</title>
+
+  <style>
+
+    body {
+      font-family: sans-serif;
+      line-height: 1.5;
+      margin: 0;
+      background-color: #f2f2f2;
+      color: #222;
+    }
+
+    header {
+      background-color: #1f3a5f;
+      color: white;
+      padding: 20px 40px;
+
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px; 
+    }
+
+    header img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid white;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 20px auto;
+      background-color: white;
+      padding: 10px 30px 30px 30px;
+    }
+
+    h2 {
+      color: #1f3a5f;
+      border-bottom: 2px solid #1f3a5f;
+      padding-bottom: 4px;
+    }
+
+    dt {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+    th, td {
+      border: 1px solid #555;
+      padding: 8px;
+      text-align: left;
+    }
+
+    
+    input, textarea {
+      width: 100%;
+      padding: 6px;
+      box-sizing: border-box;
+    }
+
+    button {
+      padding: 8px 20px;
+      background-color: #1f3a5f;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  #profile-photo {
+    order: 1;
+    margin-bottom: 10px;
+  }
+
+  #intro {
+    order: 2;
+  }
+
+  main {
+    margin: 0;
+    padding: 10px 15px 20px 15px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+}
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <img src="my_photo.jpeg">
+    <div>
+      <h1>Ashim Bogati</h1>
+      <p>Email: ashimbogati0@gmail.com</p>
+      <p>Phone: 9814216243</p>
+      <p>Address: Kathmandu, Nepal</p>
+    </div>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Career Objective</h2>
+      <p>
+        I am a computer engineering student who likes building small web apps and learning new things on my own.
+        I want to work as a software developer where I can improve my skills and build useful products.
+        In the future I would like to start my own tech company.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <table>
+        <tr>
+          <th>School/College</th>
+          <th>Level</th>
+          <th>Year</th>
+          <th>Major</th>
+        </tr>
+        <tr>
+          <td>Sagarmatha Engineering College</td>
+          <td>Bachelor</td>
+          <td>2024 - Present</td>
+          <td>Computer Engineering</td>
+        </tr>
+        <tr>
+          <td>National School of Science, NIST</td>
+          <td>+2</td>
+          <td>2022 - 2024</td>
+          <td>Science</td>
+        </tr>
+        <tr>
+          <td>Kathmandu Model School</td>
+          <td>SEE</td>
+          <td>2022</td>
+          <td>General</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML and CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>C programming</li>
+        <li>Designing</li>
+        <li>LaTeX and Word document formatting</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <dl>
+        <dt>Finderr</dt>
+        <dd>A Lost and Found website for college campuses, made for a hackathon. It has live search, filters and a detail page for every item.</dd>
+        <dd><b>My role:</b> I designed and coded the whole website using HTML, CSS and JavaScript.</dd>
+
+        <dt>SentinelAI</dt>
+        <dd>A fraud detection system that checks transactions in real time. The backend uses Python, Flask and an Isolation Forest model.</dd>
+        <dd><b>My role:</b> I built the backend and the REST API for a hackathon.</dd>
+
+        <dt>Woolcraft</dt>
+        <dd>An online shop for crochet products with a cart, checkout, filters and a shipping calculator.</dd>
+        <dd><b>My role:</b> I was the only developer and built the whole page.</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Hobbies and Interests</h2>
+      <ul>
+        <li>Making math and generative art with code</li>
+        <li>Startups and entrepreneurship</li>
+        <li>Designing social apps</li>
+        <li>Solving algorithm problems</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <ul>
+        <li>English</li>
+        <li>Nepali</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name">
+        </p>
+        <p>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email">
+        </p>
+        <p>
+          <label for="phone">Phone Number:</label><br>
+          <input type="tel" id="phone" name="phone">
+        </p>
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="5"></textarea>
+        </p>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p style="color:gray; text-align: center;">2026 Ashim</p>
+  </footer>
+
+</body>
+</html>
